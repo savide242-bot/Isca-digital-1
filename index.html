@@ -3,22 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A little gift for you and your little one. Read your digital baby recipe ebook directly on this page.">
+  <meta name="description" content="Read and download the digital baby recipe ebook directly on this page.">
   <title>Baby Recipe Ebook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #fbf8f2;
-      --bg-sage-soft: #eef4ec;
-      --card-bg: rgba(255, 255, 255, 0.72);
-      --border-soft: rgba(78, 126, 94, 0.18);
-      --text-primary: #1f3327;
-      --text-secondary: #4a6052;
       --accent-green: #3f7a56;
-      --accent-sage: #7ea68a;
-      --accent-warm: #f3e5d8;
+      --accent-green-hover: #326345;
       --viewer-bg: #323639;
     }
 
@@ -30,169 +20,24 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--bg-cream);
-    }
-
+    html,
     body {
       width: 100%;
-      min-height: 100vh;
-      overflow-x: hidden;
-      overflow-y: auto;
-      background-color: var(--bg-cream);
-      color: var(--text-primary);
-      font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    /* Welcome Hero Section */
-    .welcome-section {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 92vh;
-      min-height: 92svh;
-      width: 100%;
-      padding: clamp(48px, 8vh, 88px) clamp(20px, 5vw, 48px) clamp(40px, 6vh, 64px);
-      background:
-        radial-gradient(circle at 15% 20%, rgba(169, 207, 177, 0.32) 0%, transparent 45%),
-        radial-gradient(circle at 85% 18%, rgba(244, 219, 198, 0.42) 0%, transparent 42%),
-        radial-gradient(circle at 50% 90%, rgba(196, 222, 199, 0.35) 0%, transparent 50%),
-        linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-sage-soft) 100%);
-      overflow: hidden;
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .welcome-card {
-      position: relative;
-      z-index: 1;
-      max-width: 720px;
-      width: 100%;
-      text-align: center;
-      padding: clamp(36px, 6vw, 60px) clamp(24px, 5vw, 56px);
-      background: var(--card-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border-soft);
-      border-radius: 32px;
-      box-shadow:
-        0 20px 60px rgba(31, 51, 39, 0.06),
-        0 2px 10px rgba(31, 51, 39, 0.03);
-      animation: fadeUp 0.8s ease-out both;
-    }
-
-    .botanical-mark {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 56px;
-      height: 56px;
-      margin-bottom: 24px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #e7f2e5 0%, #f6ece1 100%);
-      border: 1px solid rgba(78, 126, 94, 0.16);
-      color: var(--accent-green);
-    }
-
-    .botanical-mark svg {
-      width: 28px;
-      height: 28px;
-    }
-
-    .welcome-headline {
-      font-family: "Fraunces", Georgia, "Times New Roman", serif;
-      font-size: clamp(1.7rem, 4vw, 2.75rem);
-      font-weight: 600;
-      line-height: 1.24;
-      letter-spacing: 0.02em;
-      color: var(--text-primary);
-      text-wrap: balance;
-      margin-bottom: 22px;
-    }
-
-    .welcome-subtitle {
-      font-size: clamp(1.08rem, 2.2vw, 1.32rem);
-      font-weight: 700;
-      line-height: 1.45;
-      color: var(--accent-green);
-      text-wrap: balance;
-      margin-bottom: 18px;
-    }
-
-    .divider {
-      width: 56px;
-      height: 2px;
-      margin: 0 auto 20px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, transparent, var(--accent-sage), transparent);
-    }
-
-    .welcome-description {
-      max-width: 560px;
-      margin: 0 auto 26px;
-      font-size: clamp(1rem, 1.8vw, 1.12rem);
-      font-weight: 500;
-      line-height: 1.7;
-      color: var(--text-secondary);
-      text-wrap: pretty;
-    }
-
-    .welcome-signature {
-      display: inline-block;
-      padding: 10px 22px;
-      border-radius: 999px;
-      background-color: rgba(63, 122, 86, 0.08);
-      border: 1px solid rgba(63, 122, 86, 0.14);
-      font-size: clamp(0.95rem, 1.6vw, 1.04rem);
-      font-weight: 600;
-      font-style: italic;
-      line-height: 1.4;
-      color: var(--text-primary);
-    }
-
-    /* Subtle non-button scroll cue */
-    .scroll-cue {
-      position: relative;
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      margin-top: clamp(28px, 4.5vh, 42px);
-      color: var(--accent-green);
-      opacity: 0.85;
-      user-select: none;
-      animation: fadeUp 0.9s ease-out 0.2s both;
-    }
-
-    .scroll-cue-arrow {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background-color: rgba(255, 255, 255, 0.7);
-      border: 1px solid rgba(78, 126, 94, 0.2);
-      animation: gentleBounce 2.2s ease-in-out infinite;
-    }
-
-    .scroll-cue-arrow svg {
-      width: 18px;
-      height: 18px;
-    }
-
-    /* Embedded PDF Section */
-    .ebook-section {
-      position: relative;
-      width: 100%;
+      height: 100%;
       height: 100vh;
       height: 100dvh;
+      overflow: hidden;
       background-color: var(--viewer-bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .viewer-container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      height: 100vh;
+      height: 100dvh;
     }
 
     .loader {
@@ -235,7 +80,6 @@
       background-color: transparent;
     }
 
-    /* Subtle floating download button */
     .download-fab {
       position: fixed;
       right: max(18px, env(safe-area-inset-right));
@@ -253,19 +97,19 @@
       letter-spacing: 0.01em;
       text-decoration: none;
       box-shadow:
-        0 8px 24px rgba(31, 51, 39, 0.24),
-        0 2px 6px rgba(31, 51, 39, 0.14);
+        0 8px 24px rgba(0, 0, 0, 0.3),
+        0 2px 6px rgba(0, 0, 0, 0.18);
       border: 1px solid rgba(255, 255, 255, 0.22);
       transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .download-fab:hover,
     .download-fab:focus-visible {
-      background-color: #326345;
+      background-color: var(--accent-green-hover);
       transform: translateY(-2px);
       box-shadow:
-        0 12px 28px rgba(31, 51, 39, 0.3),
-        0 3px 8px rgba(31, 51, 39, 0.18);
+        0 12px 28px rgba(0, 0, 0, 0.36),
+        0 3px 8px rgba(0, 0, 0, 0.22);
       outline: none;
     }
 
@@ -298,26 +142,6 @@
       font-size: 15px;
     }
 
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(16px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @keyframes gentleBounce {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(6px);
-      }
-    }
-
     @keyframes spin {
       to {
         transform: rotate(360deg);
@@ -325,25 +149,6 @@
     }
 
     @media (max-width: 600px) {
-      .welcome-section {
-        min-height: 88svh;
-      }
-
-      .welcome-card {
-        border-radius: 24px;
-      }
-
-      .botanical-mark {
-        width: 48px;
-        height: 48px;
-        margin-bottom: 18px;
-      }
-
-      .botanical-mark svg {
-        width: 24px;
-        height: 24px;
-      }
-
       .download-fab {
         padding: 9px 14px;
         font-size: 12.5px;
@@ -353,9 +158,6 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .welcome-card,
-      .scroll-cue,
-      .scroll-cue-arrow,
       .spinner,
       .download-fab {
         animation: none;
@@ -365,66 +167,26 @@
   </style>
 </head>
 <body>
-  <main>
-    <section class="welcome-section" aria-labelledby="welcome-heading">
-      <div class="welcome-card">
-        <div class="botanical-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
-            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-          </svg>
-        </div>
+  <main class="viewer-container">
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <span>Loading ebook...</span>
+    </div>
 
-        <h1 id="welcome-heading" class="welcome-headline">
-          A LITTLE GIFT FOR YOU &amp; YOUR LITTLE ONE! 💚
-        </h1>
+    <iframe
+      id="pdfFrame"
+      class="pdf-frame"
+      src="https://drive.google.com/file/d/1dh3mMpFqyotk0z6GQeneR3856tF-zyVE/preview"
+      title="Digital Baby Recipe Ebook"
+      allow="fullscreen"
+      allowfullscreen
+      loading="eager"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
 
-        <p class="welcome-subtitle">
-          Your guide to happier, healthier mealtimes starts here!
-        </p>
-
-        <div class="divider" aria-hidden="true"></div>
-
-        <p class="welcome-description">
-          Everything you need to feel more confident and inspired when preparing meals for your little one.
-        </p>
-
-        <p class="welcome-signature">
-          Made with love, just for you and your baby. 💚
-        </p>
-      </div>
-
-      <div class="scroll-cue" aria-hidden="true">
-        <span class="scroll-cue-arrow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5v14" />
-            <path d="m19 12-7 7-7-7" />
-          </svg>
-        </span>
-      </div>
-    </section>
-
-    <section class="ebook-section" aria-label="Digital Baby Recipe Ebook">
-      <div class="loader" id="loader" role="status" aria-live="polite">
-        <div class="spinner" aria-hidden="true"></div>
-        <span>Loading ebook...</span>
-      </div>
-
-      <iframe
-        id="pdfFrame"
-        class="pdf-frame"
-        src="https://drive.google.com/file/d/1dh3mMpFqyotk0z6GQeneR3856tF-zyVE/preview"
-        title="Digital Baby Recipe Ebook"
-        allow="fullscreen"
-        allowfullscreen
-        loading="eager"
-        referrerpolicy="no-referrer-when-downgrade"
-      ></iframe>
-
-      <noscript>
-        Please enable JavaScript in your browser to view the embedded ebook.
-      </noscript>
-    </section>
+    <noscript>
+      Please enable JavaScript in your browser to view the embedded ebook.
+    </noscript>
   </main>
 
   <a
